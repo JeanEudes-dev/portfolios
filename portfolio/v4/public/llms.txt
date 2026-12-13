@@ -1,0 +1,44 @@
+# Jean-Eudes Assogba
+
+> Senior backend engineer from Benin, based in Northern Cyprus. Building production software since 2019: backend, scalability and AI integration. Founder of AYIHALABS, co-founder of BrollyHub, Software Expert at Cyprus International University.
+
+## Current roles
+
+- Founder, [AYIHALABS](https://ayihalabs.com): software company registered in Benin, team of five
+- Co-founder and Founding Backend Engineer, [BrollyHub](https://brollyhub.com) / LC for Development (since January 2023)
+- Software Expert, Cyprus International University (since May 2026): PHP/Laravel, DevOps
+
+## Work
+
+- [BrollyHub Academia](https://academia.brollyhub.com): academic platform with Stripe billing
+- [BrollyHub](https://brollyhub.com): ecosystem with an ERP and a video-conferencing platform built from scratch (live translation, transcription, voice-invoked in-meeting AI)
+- [Ahidaho](https://ahidaho.com): Benin marketplace, web and an Android app on Google Play. Mobile money (MTN, Moov, Celtiis, Coris), cash on delivery, rider delivery, admin communication center
+- [Ciel](https://jean-eudes-asg.github.io/ciel/): open-source Rust desktop app for Windows and Linux that shows what AI coding agents are doing and asks before anything runs
+- [Aveem University System](https://aveemuni.com): lead developer, January 2023 to December 2024
+- RenoSmarter.ai: US client, six months from March 2025. AI accuracy from 54% to 81%. Supabase Auth in production
+- [ayihalabs.com](https://ayihalabs.com): company site
+
+## Earlier
+
+- IT Staff and Software Engineer, Rauf Denktaş University (June 2023 to May 2026)
+- 2019 to 2022: freelance and private-institution work, under NDA
+
+## Stack
+
+- Languages and frameworks: Python/Django, PHP/Laravel, Node, TypeScript, React, Rust
+- Cloud: Google Cloud, AWS, Cloudflare, Laravel Forge, Laravel Cloud
+- Payments and auth: Stripe, FeexPay (mobile money), Supabase Auth
+- AI: Claude Code on remote servers, scheduled unattended agent runs, multi-model build/review workflows
+
+## Education
+
+- Master's in progress, Cyprus International University (until February 2028)
+- BSc Computer Software Engineering, Rauf Denktaş University (2022 to 2026), CGPA 3.95/4.00
+
+## Links and contact
+
+- [Portfolio in English](https://jeaneudes-dev.github.io/portfolios/)
+- [Portfolio in French](https://jeaneudes-dev.github.io/portfolios/fr/)
+- [LinkedIn](https://www.linkedin.com/in/jean-eudes-dev)
+- Email: admin@ayihalabs.com
+- WhatsApp: +229 63654589

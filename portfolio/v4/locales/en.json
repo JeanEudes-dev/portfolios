@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Jean-Eudes Assogba | Founder of AYIHALABS, senior backend engineer",
+    "description": "Jean-Eudes Assogba is a senior backend engineer from Benin, based in Northern Cyprus, building production software since 2019. Founder of AYIHALABS, co-founder of BrollyHub, Software Expert at Cyprus International University.",
+    "ogLocale": "en_US",
+    "ogAlt": "The name Jean-Eudes Assogba in large type behind a pair of copper curly brackets"
+  },
+  "nav": { "label": "Main", "skip": "Skip to content", "work": "Work", "path": "Path", "contact": "Contact", "language": "Language" },
+  "hero": {
+    "role": "Founder, AYIHALABS",
+    "title": "Senior backend engineer",
+    "since": "since 2019",
+    "scroll": "Scroll"
+  },
+  "now": {
+    "label": "Now",
+    "statement": "Since 2019 I have built production software: backend, scalability and AI integration. Today I am the founder of *AYIHALABS*, a co-founder of *BrollyHub* and Software Expert at *Cyprus International University*."
+  },
+  "work": {
+    "label": "Work",
+    "heading": "Seven products and systems",
+    "picture": "Home page of",
+    "result": { "label": "AI accuracy", "from": "From 54%", "to": "to 81%" },
+    "items": [
+      { "name": "BrollyHub Academia", "image": "academia", "kind": "Academic platform", "text": "An academic platform with Stripe billing.", "url": "https://academia.brollyhub.com", "note": "academia.brollyhub.com" },
+      { "name": "BrollyHub", "image": "brollyhub", "kind": "Ecosystem", "text": "An ecosystem with an ERP and a video-conferencing platform built from scratch: live translation, transcription and in-meeting AI you call by voice.", "url": "https://brollyhub.com", "note": "brollyhub.com" },
+      { "name": "Ahidaho", "image": "ahidaho", "kind": "Benin marketplace", "text": "*Commandez. Recevez. Payez.* On the web and as an Android app on Google Play. Mobile money through MTN, Moov, Celtiis and Coris, cash on delivery, rider delivery and an admin communication center.", "url": "https://ahidaho.com", "note": "ahidaho.com" },
+      { "name": "Ciel", "image": "ciel", "kind": "Rust desktop app", "text": "Open source, for Windows and Linux. It shows what AI coding agents are doing and asks before anything runs.", "url": "https://jean-eudes-asg.github.io/ciel/", "note": "jean-eudes-asg.github.io/ciel" },
+      { "name": "Aveem", "image": "aveem", "kind": "University system", "text": "Lead developer of the Aveem University System, January 2023 to December 2024.", "url": "https://aveemuni.com", "note": "aveemuni.com" },
+      { "name": "RenoSmarter.ai", "image": "", "kind": "US client", "text": "Six months from March 2025. Supabase Auth in production.", "url": "", "note": "2025" },
+      { "name": "ayihalabs.com", "image": "ayihalabs-en", "kind": "Company site", "text": "AYIHALABS is a software company registered in Benin, with a team of five.", "url": "https://ayihalabs.com", "note": "ayihalabs.com" }
+    ]
+  },
+  "path": {
+    "label": "Path",
+    "heading": "2019 to today",
+    "items": [
+      { "mark": "2019", "entries": [
+        { "when": "2019 to 2022", "title": "Freelance and private-institution work", "text": "Under NDA." }
+      ] },
+      { "mark": "2022", "entries": [
+        { "when": "2022 to 2026", "title": "BSc Computer Software Engineering", "text": "Rauf Denktaş University. CGPA 3.95/4.00." }
+      ] },
+      { "mark": "2023", "entries": [
+        { "when": "Since January 2023", "title": "Co-founded BrollyHub", "text": "Co-founder and Founding Backend Engineer, LC for Development." },
+        { "when": "January 2023 to December 2024", "title": "Lead Developer, Aveem University System", "text": "aveemuni.com" },
+        { "when": "June 2023 to May 2026", "title": "IT Staff and Software Engineer", "text": "Rauf Denktaş University." }
+      ] },
+      { "mark": "2025", "entries": [
+        { "when": "Six months from March 2025", "title": "RenoSmarter.ai, for a US client", "text": "AI accuracy from 54% to 81%. Supabase Auth in production." }
+      ] },
+      { "mark": "2026", "entries": [
+        { "when": "Since May 2026", "title": "Software Expert, Cyprus International University", "text": "PHP/Laravel and DevOps." },
+        { "when": "Today", "title": "Founder, AYIHALABS", "text": "Alongside BrollyHub and Cyprus International University. Master's in progress at CIU until February 2028." }
+      ] }
+    ]
+  },
+  "stack": {
+    "label": "Stack",
+    "heading": "What I work with",
+    "groups": [
+      { "label": "Languages and frameworks", "items": ["Python/Django", "PHP/Laravel", "Node", "TypeScript", "React", "Rust"] },
+      { "label": "Cloud", "items": ["Google Cloud", "AWS", "Cloudflare", "Laravel Forge", "Laravel Cloud"] },
+      { "label": "Payments and auth", "items": ["Stripe", "FeexPay (mobile money)", "Supabase Auth"] },
+      { "label": "AI", "items": ["Claude Code on remote servers", "Scheduled unattended agent runs", "Multi-model build/review workflows"] }
+    ]
+  },
+  "contact": { "label": "Contact", "email": "Email" }
+}
