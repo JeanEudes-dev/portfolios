@@ -7,9 +7,9 @@
     "build": "next build",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "deploy": "npm run build && npx gh-pages -d out -t"
+    "deploy": "npm run build && wrangler deploy"
   },
-  "homepage": "https://JeanEudes-dev.github.io/portfolios",
+  "homepage": "https://jeaneudes.ayihalabs.com",
   "dependencies": {
     "next": "^16.5.1",
     "react": "^19.3.1",
@@ -23,7 +23,7 @@
     "@types/three": "^0.187.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.1",
-    "gh-pages": "^6.3.0",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "wrangler": "^4.173.1"
   }
 }

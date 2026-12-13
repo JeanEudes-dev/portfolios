@@ -2,7 +2,7 @@
 
 Personal site of Jean-Eudes Assogba, founder of AYIHALABS and senior backend engineer.
 
-Live: https://jeaneudes-dev.github.io/portfolios/
+Live: https://jeaneudes.ayihalabs.com/
 
 ## Versions
 
@@ -20,7 +20,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:3000/portfolios/. See [`portfolio/v4/README.md`](portfolio/v4/README.md) for structure, build and deployment.
+Then open http://localhost:3000/. See [`portfolio/v4/README.md`](portfolio/v4/README.md) for structure, build and deployment.
 
 ## Contact
 

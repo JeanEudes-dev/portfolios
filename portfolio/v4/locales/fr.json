@@ -20,14 +20,13 @@
     "label": "Projets",
     "heading": "Sept produits et systèmes",
     "picture": "Page d’accueil de",
-    "result": { "label": "Précision de l’IA", "from": "De 54 %", "to": "à 81 %" },
     "items": [
       { "name": "BrollyHub Academia", "image": "academia", "kind": "Plateforme académique", "text": "Une plateforme académique avec facturation Stripe.", "url": "https://academia.brollyhub.com", "note": "academia.brollyhub.com" },
-      { "name": "BrollyHub", "image": "brollyhub", "kind": "Écosystème", "text": "Un écosystème avec un ERP et une plateforme de visioconférence construite de zéro : traduction en direct, transcription et IA activée à la voix pendant la réunion.", "url": "https://brollyhub.com", "note": "brollyhub.com" },
-      { "name": "Ahidaho", "image": "ahidaho", "kind": "Marketplace au Bénin", "text": "*Commandez. Recevez. Payez.* Sur le web et en application Android sur Google Play. Mobile money avec MTN, Moov, Celtiis et Coris, paiement à la livraison, livraison par coursier et centre de communication pour les administrateurs.", "url": "https://ahidaho.com", "note": "ahidaho.com" },
-      { "name": "Ciel", "image": "ciel", "kind": "Application de bureau en Rust", "text": "Open source, pour Windows et Linux. Elle montre ce que font les agents de code IA et demande avant toute exécution.", "url": "https://jean-eudes-asg.github.io/ciel/", "note": "jean-eudes-asg.github.io/ciel" },
+      { "name": "BrollyHub", "image": "brollyhub", "kind": "Écosystème", "text": "Un écosystème avec un ERP et une plateforme de visioconférence développée de A à Z : traduction en direct, transcription et IA activée à la voix pendant la réunion.", "url": "https://brollyhub.com", "note": "brollyhub.com" },
+      { "name": "Ahidaho", "image": "ahidaho", "kind": "Marketplace au Bénin", "text": "*Commandez. Recevez. Payez.* Sur le web et sur Google Play, avec une seule application Android pour les acheteurs, les vendeurs et les livreurs. Paiement par mobile money (MTN, Moov, Celtiis et Coris) ou à la livraison, versements automatiques aux vendeurs et aux livreurs, et centre de communication pour les administrateurs.", "url": "https://ahidaho.com", "note": "ahidaho.com" },
+      { "name": "Ciel", "image": "ciel", "kind": "Application de bureau en Rust", "text": "Open source, pour Windows et Linux. Elle montre ce que font les agents de code IA et demande votre accord avant toute exécution.", "url": "https://jean-eudes-asg.github.io/ciel/", "note": "jean-eudes-asg.github.io/ciel" },
       { "name": "Aveem", "image": "aveem", "kind": "Système universitaire", "text": "Développeur principal de l’Aveem University System, de janvier 2023 à décembre 2024.", "url": "https://aveemuni.com", "note": "aveemuni.com" },
-      { "name": "RenoSmarter.ai", "image": "", "kind": "Client américain", "text": "Six mois à partir de mars 2025. Supabase Auth en production.", "url": "", "note": "2025" },
+      { "name": "RenoSmarter.ai", "image": "renosmarter", "kind": "Client américain", "text": "*Précision de l’IA de 54 % à 81 %.* Un assistant de rénovation pour les idées de design, les matériaux et l’estimation des coûts. Six mois à partir de mars 2025, avec Supabase Auth en production.", "url": "https://www.renosmarter.ai", "note": "renosmarter.ai" },
       { "name": "ayihalabs.com", "image": "ayihalabs", "kind": "Site de l’entreprise", "text": "AYIHALABS est une entreprise de logiciels enregistrée au Bénin, avec une équipe de cinq personnes.", "url": "https://ayihalabs.com", "note": "ayihalabs.com" }
     ]
   },
@@ -39,12 +38,12 @@
         { "when": "2019 à 2022", "title": "Freelance et institutions privées", "text": "Sous NDA." }
       ] },
       { "mark": "2022", "entries": [
-        { "when": "2022 à 2026", "title": "BSc Computer Software Engineering", "text": "Rauf Denktaş University. CGPA 3,95/4,00." }
+        { "when": "2022 à 2026", "title": "BSc Computer Software Engineering", "text": "Rauf Denktaş University. Moyenne générale (CGPA) : 3,95/4,00." }
       ] },
       { "mark": "2023", "entries": [
         { "when": "Depuis janvier 2023", "title": "Cofondation de BrollyHub", "text": "Cofondateur et Founding Backend Engineer, LC for Development." },
         { "when": "Janvier 2023 à décembre 2024", "title": "Développeur principal, Aveem University System", "text": "aveemuni.com" },
-        { "when": "Juin 2023 à mai 2026", "title": "Personnel IT et ingénieur logiciel", "text": "Rauf Denktaş University." }
+        { "when": "Juin 2023 à mai 2026", "title": "Membre de l’équipe informatique et ingénieur logiciel", "text": "Rauf Denktaş University." }
       ] },
       { "mark": "2025", "entries": [
         { "when": "Six mois à partir de mars 2025", "title": "RenoSmarter.ai, pour un client américain", "text": "Précision de l’IA de 54 % à 81 %. Supabase Auth en production." }
@@ -62,7 +61,7 @@
       { "label": "Langages et frameworks", "items": ["Python/Django", "PHP/Laravel", "Node", "TypeScript", "React", "Rust"] },
       { "label": "Cloud", "items": ["Google Cloud", "AWS", "Cloudflare", "Laravel Forge", "Laravel Cloud"] },
       { "label": "Paiements et authentification", "items": ["Stripe", "FeexPay (mobile money)", "Supabase Auth"] },
-      { "label": "IA", "items": ["Claude Code sur serveurs distants", "Agents planifiés sans supervision", "Workflows build/review multi-modèles"] }
+      { "label": "IA", "items": ["Claude Code sur serveurs distants", "Agents autonomes planifiés", "Développement et revue multi-modèles"] }
     ]
   },
   "contact": { "label": "Contact", "email": "E-mail" }

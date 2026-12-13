@@ -35,6 +35,8 @@ const all = (s: string) => [...document.querySelectorAll<HTMLElement>(s)];
 export function startMotion(canvas: HTMLCanvasElement): () => void {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const touch = matchMedia("(hover: none), (pointer: coarse)").matches;
+  // same conditions as the plain-list timeline in globals.css
+  const flat = matchMedia("(max-height: 540px), (prefers-reduced-motion: reduce)");
   const controller = new AbortController(), { signal } = controller;
 
   const root = document.documentElement;
@@ -62,7 +64,7 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
     if (touch && !widthChanged) return;
     stickH = one(".stick").offsetHeight;
     trackW = track.scrollWidth;
-    pathPin.style.height = `${trackW - W + stickH * 1.15}px`;
+    pathPin.style.height = flat.matches ? "" : `${trackW - W + stickH * 1.15}px`;
     stops = years.map((y) => ({
       x: y.offsetLeft + y.offsetWidth / 2, y: y.offsetTop + y.offsetHeight / 2, halfW: y.offsetWidth / 2, halfH: y.offsetHeight / 2,
     }));
@@ -132,8 +134,8 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
     .catch(() => { canvas.style.display = "none"; });
 
   // ── Poses: where the braces belong in each section ──
-  const rowHolder = new Holder(), groupHolder = new Holder();
-  let heldRow = rows[0], heldGroup = groups[0];
+  const rowHolder = new Holder(), groupHolder = new Holder(), yearHolder = new Holder();
+  let heldRow = rows[0], heldGroup = groups[0], heldYear = years[0];
   /** a nudge of rotation while the braces travel, so the metal catches the light */
   const swing = (travel: number) => (reduce ? 0 : clamp(travel / 160, -1, 1) * 1.1);
 
@@ -148,7 +150,8 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
   function sayPose(drift: number, small: boolean): Pose {
     if (small) {
       // no room beside the text: one brace above it, one below
-      const size = clamp((H / 2 - 86 - sayBox.halfH) / 0.66, 40, W * 0.3);
+      const room = (H / 2 - 86 - sayBox.halfH) / 0.66;
+      const size = room < 36 ? 0.01 : Math.min(room, W * 0.3); // too short for braces: leave the text alone
       return { x: W / 2, y: sayBox.y - drift, gap: sayBox.halfH + 14 + size * 0.32, size, tall: 1, roll: 1, spin: 0, rest: 0 };
     }
     const size = Math.min(0.35 * H, 0.19 * W);
@@ -176,13 +179,24 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
     };
   }
 
+  /** the same, when the timeline is a plain list */
+  function yearPose(ease: number): Pose {
+    const b = heldYear.getBoundingClientRect();
+    const h = yearHolder.follow(b.left + b.width / 2, b.top + scrollY + b.height / 2, b.width / 2, b.height / 2, ease);
+    const size = h.halfH * 1.12;
+    return {
+      x: h.x, y: h.y - scrollY, gap: h.halfW + size * 0.32 + Math.min(16, W * 0.02), size,
+      tall: 1, roll: 0, spin: swing(yearHolder.travel), rest: 0,
+    };
+  }
+
   function stackPose(ease: number, narrow: boolean): Pose {
     const b = heldGroup.querySelector(".set")!.getBoundingClientRect(), w = setWidth.get(heldGroup) ?? b.width;
     const h = groupHolder.follow(b.left + w / 2, b.top + scrollY + b.height / 2, w / 2, Math.max(b.height * 0.56, narrow ? 34 : W * 0.04), ease);
     const size = Math.min(h.halfH, narrow ? 46 : W * 0.06);
     return {
       x: h.x, y: h.y - scrollY, gap: h.halfW + size * 0.32 + (narrow ? 8 : W * 0.012), size,
-      tall: clamp(h.halfH / size, 1, 1.7), roll: 0, spin: swing(groupHolder.travel), rest: 0,
+      tall: clamp(h.halfH / size, 1, 2.2), roll: 0, spin: swing(groupHolder.travel), rest: 0,
     };
   }
 
@@ -235,7 +249,7 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
 
     const path = clamp((-pathPin.getBoundingClientRect().top - lag) / (pathPin.offsetHeight - stickH));
     const tx = -path * (trackW - W);
-    track.style.transform = `translate3d(${tx}px,0,0)`;
+    track.style.transform = flat.matches ? "" : `translate3d(${tx}px,0,0)`;
     progress.style.transform = `scaleX(${path})`;
     // the highlight travels from the first year to the last, so both ends of the timeline fully light up
     const end = stops.length - 1, focus = mix(stops[0].x, stops[end].x, path);
@@ -243,7 +257,12 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
     while (stop < end - 1 && focus > stops[stop + 1].x) stop++;
     const between = clamp((focus - stops[stop].x) / (stops[stop + 1].x - stops[stop].x));
     const passed = smooth(between, 0.3, 0.7);
-    panels.forEach((p, i) => p.style.setProperty("--f", (i === stop ? 1 - passed : i === stop + 1 ? passed : 0).toFixed(3)));
+    if (flat.matches) {
+      heldYear = nearest(years) ?? heldYear;
+      panels.forEach((p, i) => p.style.setProperty("--f", years[i] === heldYear ? "1" : "0"));
+    } else {
+      panels.forEach((p, i) => p.style.setProperty("--f", (i === stop ? 1 - passed : i === stop + 1 ? passed : 0).toFixed(3)));
+    }
 
     cx += (mx - cx) * 0.22;
     cy += (my - cy) * 0.22;
@@ -262,21 +281,27 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
       const steps: [number, () => Pose][] = [
         [smooth(hero, 0.1, 0.86), () => sayPose(Math.max(0, -sayTop - sayRun), small)],
         [entering(work, 0.3, 0.9), () => workPose(ease, narrow)],
-        [entering(pathPin, 0.3, 1), () => pathPose(stop, between, tx)],
+        [entering(pathPin, 0.3, 1), () => (flat.matches ? yearPose(ease) : pathPose(stop, between, tx))],
         [entering(stack, 0.3, 0.9), () => stackPose(ease, narrow)],
         [smooth((H - slotBox.top - lag) / slotBox.height, 0.3, 0.92), () => contactPose(slotBox, lag)],
       ];
-      let pose = heroPose(intro), turns = 0;
+      let pose = heroPose(intro), turns = 0, shown = intro;
       for (const [weight, next] of steps) {
-        if (weight > 0) pose = weight < 1 ? blend(pose, next(), weight) : next();
-        turns += weight;
+        if (reduce) {
+          // no travelling: fade out in one section, fade in in the next
+          if (weight >= 0.5) pose = next();
+          if (weight > 0) shown = Math.abs(weight * 2 - 1);
+        } else {
+          if (weight > 0) pose = weight < 1 ? blend(pose, next(), weight) : next();
+          turns += weight;
+        }
       }
-      if (!reduce) pose.spin += turns * Math.PI * 2;
+      pose.spin += turns * Math.PI * 2;
 
       brackets.render({
         W, H, pose,
         t: reduce ? 0 : since / 1000,
-        opacity: intro,
+        opacity: shown,
         mx: reduce ? 0 : pxs,
         my: reduce ? 0 : pys,
       });
@@ -284,6 +309,7 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
   }
 
   addEventListener("resize", layout, { signal });
+  flat.addEventListener("change", () => { W = 0; layout(); }, { signal });
   layout();
   document.fonts.ready.then(() => {
     if (signal.aborted) return;

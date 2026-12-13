@@ -34,32 +34,23 @@ function WorkRow({ work, index }: { work: Content["work"]; index: number }) {
       <span className="ix mono">{two(index + 1)}</span>
       <h3 className="nm anton">{item.name}</h3>
       <span className="kd mono">{item.kind}</span>
-      <span className="ar" aria-hidden="true">{item.url && "↗"}</span>
+      <span className="ar" aria-hidden="true">↗</span>
       <div className="more">
         <div className="txt">
           <p><Emphasis text={item.text} /></p>
           <span className="url mono">{item.note}</span>
         </div>
-        {picture ? (
+        {picture && (
           <div className="pic">
             <Image src={picture} alt={`${work.picture} ${item.name}`} sizes="(max-width: 900px) 100vw, 46vw" />
           </div>
-        ) : (
-          <p className="pic result">
-            <span className="mono">{work.result.label}</span>
-            <span className="anton"><i>{work.result.from}</i> <b>{work.result.to}</b></span>
-          </p>
         )}
       </div>
     </>
   );
   return (
     <li>
-      {item.url ? (
-        <a className="row" href={item.url} target="_blank" rel="noopener">{body}</a>
-      ) : (
-        <div className="row">{body}</div>
-      )}
+      <a className="row" href={item.url} target="_blank" rel="noopener">{body}</a>
     </li>
   );
 }
@@ -73,9 +64,9 @@ export default function Portfolio({ lang }: { lang: Lang }) {
       <Motion />
 
       <header className="chrome mono">
-        <a className="brand" href="#top">Jean-Eudes Assogba</a>
+        <a className="brand" href="#top" aria-label="Jean-Eudes Assogba"><span>Jean-Eudes Assogba</span><b aria-hidden="true">{"{ }"}</b></a>
         <nav aria-label={nav.label}>
-          <a className="h" href="#work">{nav.work}</a>
+          <a href="#work">{nav.work}</a>
           <a className="h" href="#path">{nav.path}</a>
           <a href="#contact">{nav.contact}</a>
           <span className="lang" role="group" aria-label={nav.language}>
@@ -162,10 +153,10 @@ export default function Portfolio({ lang }: { lang: Lang }) {
               <span className="k mono">{contact.email}</span>
               <span className="v">{CONTACT.email}</span>
             </a>
-            <div className="lk">
+            <a className="lk" href={CONTACT.whatsapp.href} target="_blank" rel="noopener">
               <span className="k mono">WhatsApp</span>
-              <span className="v">{CONTACT.whatsapp}</span>
-            </div>
+              <span className="v">{CONTACT.whatsapp.text}</span>
+            </a>
           </div>
           <div className="pslot" aria-hidden="true" />
           <footer className="foot mono">

@@ -20,14 +20,13 @@
     "label": "Work",
     "heading": "Seven products and systems",
     "picture": "Home page of",
-    "result": { "label": "AI accuracy", "from": "From 54%", "to": "to 81%" },
     "items": [
       { "name": "BrollyHub Academia", "image": "academia", "kind": "Academic platform", "text": "An academic platform with Stripe billing.", "url": "https://academia.brollyhub.com", "note": "academia.brollyhub.com" },
       { "name": "BrollyHub", "image": "brollyhub", "kind": "Ecosystem", "text": "An ecosystem with an ERP and a video-conferencing platform built from scratch: live translation, transcription and in-meeting AI you call by voice.", "url": "https://brollyhub.com", "note": "brollyhub.com" },
-      { "name": "Ahidaho", "image": "ahidaho", "kind": "Benin marketplace", "text": "*Commandez. Recevez. Payez.* On the web and as an Android app on Google Play. Mobile money through MTN, Moov, Celtiis and Coris, cash on delivery, rider delivery and an admin communication center.", "url": "https://ahidaho.com", "note": "ahidaho.com" },
+      { "name": "Ahidaho", "image": "ahidaho", "kind": "Benin marketplace", "text": "*Commandez. Recevez. Payez.* On the web and on Google Play, with one Android app for buyers, sellers and riders. Mobile money through MTN, Moov, Celtiis and Coris, cash on delivery, automatic payouts to sellers and riders, and an admin communication center.", "url": "https://ahidaho.com", "note": "ahidaho.com" },
       { "name": "Ciel", "image": "ciel", "kind": "Rust desktop app", "text": "Open source, for Windows and Linux. It shows what AI coding agents are doing and asks before anything runs.", "url": "https://jean-eudes-asg.github.io/ciel/", "note": "jean-eudes-asg.github.io/ciel" },
       { "name": "Aveem", "image": "aveem", "kind": "University system", "text": "Lead developer of the Aveem University System, January 2023 to December 2024.", "url": "https://aveemuni.com", "note": "aveemuni.com" },
-      { "name": "RenoSmarter.ai", "image": "", "kind": "US client", "text": "Six months from March 2025. Supabase Auth in production.", "url": "", "note": "2025" },
+      { "name": "RenoSmarter.ai", "image": "renosmarter", "kind": "US client", "text": "*AI accuracy from 54% to 81%.* A home renovation assistant for design ideas, materials and cost estimates. Six months from March 2025, with Supabase Auth in production.", "url": "https://www.renosmarter.ai", "note": "renosmarter.ai" },
       { "name": "ayihalabs.com", "image": "ayihalabs-en", "kind": "Company site", "text": "AYIHALABS is a software company registered in Benin, with a team of five.", "url": "https://ayihalabs.com", "note": "ayihalabs.com" }
     ]
   },
