@@ -15,7 +15,7 @@
 - [Ahidaho](https://ahidaho.com): Benin marketplace, web and one Android app on Google Play for buyers, sellers and riders. Mobile money (MTN, Moov, Celtiis, Coris), cash on delivery, automatic payouts to sellers and riders, admin communication center
 - [Ciel](https://jean-eudes-asg.github.io/ciel/): open-source Rust desktop app for Windows and Linux that shows what AI coding agents are doing and asks before anything runs
 - [Aveem University System](https://aveemuni.com): lead developer, January 2023 to December 2024
-- [RenoSmarter.ai](https://www.renosmarter.ai): home renovation assistant (design ideas, materials, cost estimates) for a US client, six months from March 2025. AI accuracy from 54% to 81%. Supabase Auth in production
+- [RenoSmarter.ai](https://www.renosmarter.ai): home renovation assistant (design ideas, materials, cost estimates) for a US client, six months from March 2025. AI pricing accuracy from 54% to 81%. Supabase Auth in production
 - [ayihalabs.com](https://ayihalabs.com): company site
 
 ## Earlier

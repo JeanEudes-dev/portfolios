@@ -26,7 +26,7 @@
       { "name": "Ahidaho", "image": "ahidaho", "kind": "Marketplace au Bénin", "text": "*Commandez. Recevez. Payez.* Sur le web et sur Google Play, avec une seule application Android pour les acheteurs, les vendeurs et les livreurs. Paiement par mobile money (MTN, Moov, Celtiis et Coris) ou à la livraison, versements automatiques aux vendeurs et aux livreurs, et centre de communication pour les administrateurs.", "url": "https://ahidaho.com", "note": "ahidaho.com" },
       { "name": "Ciel", "image": "ciel", "kind": "Application de bureau en Rust", "text": "Open source, pour Windows et Linux. Elle montre ce que font les agents de code IA et demande votre accord avant toute exécution.", "url": "https://jean-eudes-asg.github.io/ciel/", "note": "jean-eudes-asg.github.io/ciel" },
       { "name": "Aveem", "image": "aveem", "kind": "Système universitaire", "text": "Développeur principal de l’Aveem University System, de janvier 2023 à décembre 2024.", "url": "https://aveemuni.com", "note": "aveemuni.com" },
-      { "name": "RenoSmarter.ai", "image": "renosmarter", "kind": "Client américain", "text": "*Précision de l’IA de 54 % à 81 %.* Un assistant de rénovation pour les idées de design, les matériaux et l’estimation des coûts. Six mois à partir de mars 2025, avec Supabase Auth en production.", "url": "https://www.renosmarter.ai", "note": "renosmarter.ai" },
+      { "name": "RenoSmarter.ai", "image": "renosmarter", "kind": "Client américain", "text": "*Précision des prix estimés par l’IA : de 54 % à 81 %.* Un assistant de rénovation pour les idées de design, les matériaux et l’estimation des coûts. Six mois à partir de mars 2025, avec Supabase Auth en production.", "url": "https://www.renosmarter.ai", "note": "renosmarter.ai" },
       { "name": "ayihalabs.com", "image": "ayihalabs", "kind": "Site de l’entreprise", "text": "AYIHALABS est une entreprise de logiciels enregistrée au Bénin, avec une équipe de cinq personnes.", "url": "https://ayihalabs.com", "note": "ayihalabs.com" }
     ]
   },
@@ -46,7 +46,7 @@
         { "when": "Juin 2023 à mai 2026", "title": "Membre de l’équipe informatique et ingénieur logiciel", "text": "Rauf Denktaş University." }
       ] },
       { "mark": "2025", "entries": [
-        { "when": "Six mois à partir de mars 2025", "title": "RenoSmarter.ai, pour un client américain", "text": "Précision de l’IA de 54 % à 81 %. Supabase Auth en production." }
+        { "when": "Six mois à partir de mars 2025", "title": "RenoSmarter.ai, pour un client américain", "text": "Précision des prix estimés par l’IA : de 54 % à 81 %. Supabase Auth en production." }
       ] },
       { "mark": "2026", "entries": [
         { "when": "Depuis mai 2026", "title": "Software Expert, Cyprus International University", "text": "PHP/Laravel et DevOps." },

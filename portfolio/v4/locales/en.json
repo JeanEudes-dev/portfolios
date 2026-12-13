@@ -26,7 +26,7 @@
       { "name": "Ahidaho", "image": "ahidaho", "kind": "Benin marketplace", "text": "*Commandez. Recevez. Payez.* On the web and on Google Play, with one Android app for buyers, sellers and riders. Mobile money through MTN, Moov, Celtiis and Coris, cash on delivery, automatic payouts to sellers and riders, and an admin communication center.", "url": "https://ahidaho.com", "note": "ahidaho.com" },
       { "name": "Ciel", "image": "ciel", "kind": "Rust desktop app", "text": "Open source, for Windows and Linux. It shows what AI coding agents are doing and asks before anything runs.", "url": "https://jean-eudes-asg.github.io/ciel/", "note": "jean-eudes-asg.github.io/ciel" },
       { "name": "Aveem", "image": "aveem", "kind": "University system", "text": "Lead developer of the Aveem University System, January 2023 to December 2024.", "url": "https://aveemuni.com", "note": "aveemuni.com" },
-      { "name": "RenoSmarter.ai", "image": "renosmarter", "kind": "US client", "text": "*AI accuracy from 54% to 81%.* A home renovation assistant for design ideas, materials and cost estimates. Six months from March 2025, with Supabase Auth in production.", "url": "https://www.renosmarter.ai", "note": "renosmarter.ai" },
+      { "name": "RenoSmarter.ai", "image": "renosmarter", "kind": "US client", "text": "*AI pricing accuracy from 54% to 81%.* A home renovation assistant for design ideas, materials and cost estimates. Six months from March 2025, with Supabase Auth in production.", "url": "https://www.renosmarter.ai", "note": "renosmarter.ai" },
       { "name": "ayihalabs.com", "image": "ayihalabs-en", "kind": "Company site", "text": "AYIHALABS is a software company registered in Benin, with a team of five.", "url": "https://ayihalabs.com", "note": "ayihalabs.com" }
     ]
   },
@@ -46,7 +46,7 @@
         { "when": "June 2023 to May 2026", "title": "IT Staff and Software Engineer", "text": "Rauf Denktaş University." }
       ] },
       { "mark": "2025", "entries": [
-        { "when": "Six months from March 2025", "title": "RenoSmarter.ai, for a US client", "text": "AI accuracy from 54% to 81%. Supabase Auth in production." }
+        { "when": "Six months from March 2025", "title": "RenoSmarter.ai, for a US client", "text": "AI pricing accuracy from 54% to 81%. Supabase Auth in production." }
       ] },
       { "mark": "2026", "entries": [
         { "when": "Since May 2026", "title": "Software Expert, Cyprus International University", "text": "PHP/Laravel and DevOps." },
