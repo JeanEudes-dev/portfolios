@@ -64,5 +64,5 @@
       { "label": "AI", "items": ["Claude Code on remote servers", "Scheduled unattended agent runs", "Multi-model build/review workflows"] }
     ]
   },
-  "contact": { "label": "Contact", "email": "Email" }
+  "contact": { "label": "Contact", "email": "Email", "cv": { "label": "CV", "text": "English (PDF)", "href": "/cv/Jean-Eudes_Assogba_EN.pdf" } }
 }

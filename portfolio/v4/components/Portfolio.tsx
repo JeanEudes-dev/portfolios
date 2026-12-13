@@ -157,6 +157,10 @@ export default function Portfolio({ lang }: { lang: Lang }) {
               <span className="k mono">WhatsApp</span>
               <span className="v">{CONTACT.whatsapp.text}</span>
             </a>
+            <a className="lk" href={contact.cv.href} target="_blank" rel="noopener">
+              <span className="k mono">{contact.cv.label}</span>
+              <span className="v">{contact.cv.text}</span>
+            </a>
           </div>
           <div className="pslot" aria-hidden="true" />
           <footer className="foot mono">
