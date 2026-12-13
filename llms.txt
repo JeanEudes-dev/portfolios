@@ -1,5 +1,5 @@
 # Jean-Eudes Assogba
 
-This site has moved to https://jeaneudes.ayihalabs.com/
+This site has moved to https://eudes.assogba.dev/
 
-Current version of this file: https://jeaneudes.ayihalabs.com/llms.txt
+Current version of this file: https://eudes.assogba.dev/llms.txt
