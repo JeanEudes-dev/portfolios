@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://jeaneudes.ayihalabs.com/</loc>
+    <loc>https://eudes.assogba.dev/</loc>
     <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jeaneudes.ayihalabs.com/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jeaneudes.ayihalabs.com/fr/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeaneudes.ayihalabs.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eudes.assogba.dev/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eudes.assogba.dev/fr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eudes.assogba.dev/" />
   </url>
   <url>
-    <loc>https://jeaneudes.ayihalabs.com/fr/</loc>
+    <loc>https://eudes.assogba.dev/fr/</loc>
     <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jeaneudes.ayihalabs.com/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jeaneudes.ayihalabs.com/fr/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jeaneudes.ayihalabs.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eudes.assogba.dev/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eudes.assogba.dev/fr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eudes.assogba.dev/" />
   </url>
 </urlset>

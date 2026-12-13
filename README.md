@@ -2,7 +2,7 @@
 
 Personal site of Jean-Eudes Assogba, founder of AYIHALABS and senior backend engineer.
 
-Live: https://jeaneudes.ayihalabs.com/
+Live: https://eudes.assogba.dev/
 
 ## Versions
 

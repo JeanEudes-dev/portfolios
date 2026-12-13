@@ -26,4 +26,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://jeaneudes.ayihalabs.com/sitemap.xml
+Sitemap: https://eudes.assogba.dev/sitemap.xml

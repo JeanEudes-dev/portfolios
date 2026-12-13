@@ -1,6 +1,6 @@
 # Portfolio v4
 
-Personal site of Jean-Eudes Assogba. Next.js static export, React, TypeScript, three.js. English at `/`, French at `/fr/`. Live at https://jeaneudes.ayihalabs.com/
+Personal site of Jean-Eudes Assogba. Next.js static export, React, TypeScript, three.js. English at `/`, French at `/fr/`. Live at https://eudes.assogba.dev/
 
 ```bash
 npm install

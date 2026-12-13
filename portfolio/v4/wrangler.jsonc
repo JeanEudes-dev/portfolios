@@ -1,9 +1,10 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "jeaneudes-portfolio",
+  "account_id": "03a3a33f64b2d19307d91b91b2d12b0d",
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
   "preview_urls": false,
-  "routes": [{ "pattern": "jeaneudes.ayihalabs.com", "custom_domain": true }],
+  "routes": [{ "pattern": "eudes.assogba.dev", "custom_domain": true }],
   "assets": { "directory": "./out", "html_handling": "force-trailing-slash", "not_found_handling": "404-page" }
 }

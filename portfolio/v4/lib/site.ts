@@ -1,4 +1,4 @@
-export const SITE_URL = "https://jeaneudes.ayihalabs.com/";
+export const SITE_URL = "https://eudes.assogba.dev/";
 export const FR_URL = `${SITE_URL}fr/`;
 
 export const CONTACT = {

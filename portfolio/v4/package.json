@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit",
     "deploy": "npm run build && wrangler deploy"
   },
-  "homepage": "https://jeaneudes.ayihalabs.com",
+  "homepage": "https://eudes.assogba.dev",
   "dependencies": {
     "next": "^16.5.1",
     "react": "^19.3.1",

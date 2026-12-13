@@ -37,8 +37,8 @@
 
 ## Links and contact
 
-- [Portfolio in English](https://jeaneudes.ayihalabs.com/)
-- [Portfolio in French](https://jeaneudes.ayihalabs.com/fr/)
+- [Portfolio in English](https://eudes.assogba.dev/)
+- [Portfolio in French](https://eudes.assogba.dev/fr/)
 - [LinkedIn](https://www.linkedin.com/in/jean-eudes-dev)
 - Email: admin@ayihalabs.com
 - WhatsApp: +229 63654589

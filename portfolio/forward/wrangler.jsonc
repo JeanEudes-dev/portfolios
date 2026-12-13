@@ -1,0 +1,10 @@
+{
+  // Sends the previous address, jeaneudes.ayihalabs.com, to https://eudes.assogba.dev/. Deploy from this folder with `npx wrangler deploy`.
+  "name": "jeaneudes-portfolio",
+  "account_id": "8b24efd7f01f024fc7d228729210bbcd",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "jeaneudes.ayihalabs.com", "custom_domain": true }],
+  "assets": { "directory": "./public" }
+}
