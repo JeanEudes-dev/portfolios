@@ -43,8 +43,8 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
   const heroPin = one(".hero-pin"), sayPin = one(".say-pin"), pathPin = one(".path-pin"), track = one(".track");
   const name = one(".name"), n1 = one(".n1"), n2 = one(".n2"), bar = one(".bar"), progress = one(".prog i");
   const slot = one(".pslot"), cursor = one(".cursor");
-  const words = all(".say .w"), rows = all(".row"), panels = all(".pan"), years = all(".yr"), groups = all(".grp");
-  const work = one(".work"), stack = one(".stack"), sayTag = one(".say-wrap .tag"), say = one(".say"), poster = one(".poster");
+  const words = all(".say .w"), rows = all(".row"), panels = all(".pan"), years = all(".yr"), groups = all(".grp"), pubs = all(".pub");
+  const work = one(".work"), stack = one(".stack"), research = one(".research"), sayTag = one(".say-wrap .tag"), say = one(".say"), poster = one(".poster");
 
   let W = 0, H = 0, trackW = 0, docH = 1, heroY = 0, stickH = 0;
   let stops: { x: number; y: number; halfW: number; halfH: number }[] = [];
@@ -134,8 +134,8 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
     .catch(() => { canvas.style.display = "none"; });
 
   // ── Poses: where the braces belong in each section ──
-  const rowHolder = new Holder(), groupHolder = new Holder(), yearHolder = new Holder();
-  let heldRow = rows[0], heldGroup = groups[0], heldYear = years[0];
+  const rowHolder = new Holder(), groupHolder = new Holder(), yearHolder = new Holder(), pubHolder = new Holder();
+  let heldRow = rows[0], heldGroup = groups[0], heldYear = years[0], heldPub = pubs[0];
   /** a nudge of rotation while the braces travel, so the metal catches the light */
   const swing = (travel: number) => (reduce ? 0 : clamp(travel / 160, -1, 1) * 1.1);
 
@@ -200,6 +200,16 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
     };
   }
 
+  function pubPose(ease: number, narrow: boolean): Pose {
+    const b = heldPub.querySelector(".pb")!.getBoundingClientRect();
+    const h = pubHolder.follow(b.left + b.width / 2, b.top + scrollY + b.height / 2, b.width / 2, b.height / 2, ease);
+    const size = Math.min(h.halfH, narrow ? 46 : W * 0.06);
+    return {
+      x: h.x, y: h.y - scrollY, gap: h.halfW + size * 0.32 + (narrow ? 8 : W * 0.012), size,
+      tall: clamp(h.halfH / size, 1, 2.2), roll: 0, spin: swing(pubHolder.travel), rest: 0,
+    };
+  }
+
   function contactPose(b: DOMRect, lag: number): Pose {
     const size = Math.min(b.height * 0.46, b.width * 0.36);
     return { x: b.left + b.width / 2, y: b.top + lag + b.height / 2, gap: size * 0.62, size, tall: 1, roll: 0, spin: 0, rest: 1 };
@@ -246,6 +256,12 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
       group.classList.add("on");
       heldGroup = group;
     }
+    const pub = nearest(pubs) ?? heldPub;
+    if (pub !== heldPub || !pub.classList.contains("on")) {
+      heldPub.classList.remove("on");
+      pub.classList.add("on");
+      heldPub = pub;
+    }
 
     const path = clamp((-pathPin.getBoundingClientRect().top - lag) / (pathPin.offsetHeight - stickH));
     const tx = -path * (trackW - W);
@@ -283,6 +299,7 @@ export function startMotion(canvas: HTMLCanvasElement): () => void {
         [entering(work, 0.3, 0.9), () => workPose(ease, narrow)],
         [entering(pathPin, 0.3, 1), () => (flat.matches ? yearPose(ease) : pathPose(stop, between, tx))],
         [entering(stack, 0.3, 0.9), () => stackPose(ease, narrow)],
+        [entering(research, 0.3, 0.9), () => pubPose(ease, narrow)],
         [smooth((H - slotBox.top - lag) / slotBox.height, 0.3, 0.92), () => contactPose(slotBox, lag)],
       ];
       let pose = heroPose(intro), turns = 0, shown = intro;

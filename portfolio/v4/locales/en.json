@@ -64,5 +64,15 @@
       { "label": "AI", "items": ["Claude Code on remote servers", "Scheduled unattended agent runs", "Multi-model build/review workflows"] }
     ]
   },
+  "research": {
+    "label": "Research",
+    "heading": "Published papers",
+    "read": "Read the paper",
+    "me": "Jean-Eudes Assogba",
+    "items": [
+      { "when": "July 2026", "journal": "International Journal of Applied Sciences & Development", "volume": "WSEAS, volume 5", "title": "Data-Driven Policy: Forecasting the Socioeconomic Impact of Industrial Automation Using Machine Learning", "authors": ["Lawrence A. Farinola", "Jean-Eudes Assogba", "Mahougnon B. M. Assogba"], "doi": "10.37394/232029.2026.5.8" },
+      { "when": "February 2026", "journal": "Journal of Artificial Intelligence and Big Data", "volume": "Volume 6, issue 1", "title": "Predictive Modeling of Public Sentiment Using Social Media Data and Natural Language Processing Techniques", "authors": ["Lawrence A. Farinola", "Jean-Eudes Assogba"], "doi": "10.31586/jaibd.2026.6162" }
+    ]
+  },
   "contact": { "label": "Contact", "email": "Email", "cv": { "label": "CV", "text": "English (PDF)", "href": "/cv/Jean-Eudes_Assogba_EN.pdf" } }
 }

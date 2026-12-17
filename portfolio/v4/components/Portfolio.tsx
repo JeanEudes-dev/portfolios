@@ -56,7 +56,7 @@ function WorkRow({ work, index }: { work: Content["work"]; index: number }) {
 }
 
 export default function Portfolio({ lang }: { lang: Lang }) {
-  const { nav, hero, now, work, path, stack, contact } = content[lang];
+  const { nav, hero, now, work, path, stack, research, contact } = content[lang];
 
   return (
     <>
@@ -142,8 +142,36 @@ export default function Portfolio({ lang }: { lang: Lang }) {
           ))}
         </section>
 
+        <section className="research" id="research">
+          <Head n={5} label={research.label} heading={research.heading} />
+          <ol className="pubs">
+            {research.items.map((paper, i) => (
+              <li key={paper.doi}>
+                <a className="pub" href={`https://doi.org/${paper.doi}`} target="_blank" rel="noopener">
+                  <div className="pside">
+                    <span className="pn anton" aria-hidden="true">{two(i + 1)}</span>
+                    <span className="pw mono">{paper.when}</span>
+                  </div>
+                  <div className="pb">
+                    <p className="pj mono">{paper.journal} <span>{paper.volume}</span></p>
+                    <h3 className="pt serif">{paper.title}</h3>
+                    <div className="pf">
+                      <p className="pa">
+                        {paper.authors.map((name, k) => (
+                          <span key={name}>{k > 0 && <i aria-hidden="true"> · </i>}<span className="an">{name === research.me ? <b>{name}</b> : name}</span></span>
+                        ))}
+                      </p>
+                      <span className="pr mono">{research.read} <em aria-hidden="true">↗</em><small>DOI {paper.doi}</small></span>
+                    </div>
+                  </div>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </section>
+
         <section className="contact" id="contact">
-          <Head n={5} label={contact.label} heading="Jean-Eudes Assogba" />
+          <Head n={6} label={contact.label} heading="Jean-Eudes Assogba" />
           <div className="links">
             <a className="lk" href={CONTACT.linkedin.href} target="_blank" rel="noopener">
               <span className="k mono">LinkedIn</span>

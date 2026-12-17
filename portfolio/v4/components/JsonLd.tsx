@@ -9,7 +9,7 @@ export default function JsonLd({ lang }: { lang: Lang }) {
     url: lang === "fr" ? FR_URL : SITE_URL,
     name: meta.title,
     inLanguage: lang,
-    dateModified: "2026-12-13T22:32:04+02:00",
+    dateModified: "2026-12-17T16:55:00+02:00",
     mainEntity: {
       "@type": "Person",
       name: "Jean-Eudes Assogba",

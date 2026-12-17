@@ -64,5 +64,15 @@
       { "label": "IA", "items": ["Claude Code sur serveurs distants", "Agents autonomes planifiés", "Développement et revue multi-modèles"] }
     ]
   },
+  "research": {
+    "label": "Recherche",
+    "heading": "Articles publiés",
+    "read": "Lire l'article",
+    "me": "Jean-Eudes Assogba",
+    "items": [
+      { "when": "Juillet 2026", "journal": "International Journal of Applied Sciences & Development", "volume": "WSEAS, volume 5", "title": "Data-Driven Policy: Forecasting the Socioeconomic Impact of Industrial Automation Using Machine Learning", "authors": ["Lawrence A. Farinola", "Jean-Eudes Assogba", "Mahougnon B. M. Assogba"], "doi": "10.37394/232029.2026.5.8" },
+      { "when": "Février 2026", "journal": "Journal of Artificial Intelligence and Big Data", "volume": "Volume 6, numéro 1", "title": "Predictive Modeling of Public Sentiment Using Social Media Data and Natural Language Processing Techniques", "authors": ["Lawrence A. Farinola", "Jean-Eudes Assogba"], "doi": "10.31586/jaibd.2026.6162" }
+    ]
+  },
   "contact": { "label": "Contact", "email": "E-mail", "cv": { "label": "CV", "text": "Français (PDF)", "href": "/cv/Jean-Eudes_Assogba_FR.pdf" } }
 }

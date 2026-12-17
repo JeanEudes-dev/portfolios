@@ -35,6 +35,11 @@
 - Master's in progress, Cyprus International University (until February 2028)
 - BSc Computer Software Engineering, Rauf Denktaş University (2022 to 2026), CGPA 3.95/4.00
 
+## Published papers
+
+- Data-Driven Policy: Forecasting the Socioeconomic Impact of Industrial Automation Using Machine Learning. Lawrence A. Farinola, Jean-Eudes Assogba, Mahougnon B. M. Assogba. International Journal of Applied Sciences & Development (WSEAS), volume 5, July 2026. https://doi.org/10.37394/232029.2026.5.8
+- Predictive Modeling of Public Sentiment Using Social Media Data and Natural Language Processing Techniques. Lawrence A. Farinola, Jean-Eudes Assogba. Journal of Artificial Intelligence and Big Data, volume 6, issue 1, February 2026. https://doi.org/10.31586/jaibd.2026.6162
+
 ## Links and contact
 
 - [Portfolio in English](https://eudes.assogba.dev/)
